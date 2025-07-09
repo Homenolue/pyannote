@@ -1,4 +1,4 @@
-# Reactive Banana GI GTK
+# phtranslator
 
 Reactive bindings for the GTK user interface library.
 Documentation exists in source. Use `stack haddock` to build.
